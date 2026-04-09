@@ -1,0 +1,39 @@
+.nametitle {
+    width: 300px;
+    font-family: Noto Sans JP;
+    padding: 30px;
+    font-size: 32px;
+    display: flex;
+    font-weight: normal;
+    color: saddlebrown;
+}
+
+.products {
+    display: flex;
+    width: 617px;
+    justify-content: space-between;
+    font-family: "Noto Sans JP Light";
+    font-size: 21px;
+    color: saddlebrown;
+}
+
+.community {
+    font-family: "Noto Sans JP Light";
+    font-size: 21px;
+    color: saddlebrown;
+    width: 500px;
+}
+
+.store {
+    font-family: "Noto Sans JP Light";
+    font-size: 21px;
+    color: saddlebrown;
+}
+
+body {
+    background-color: beige;
+}
+
+.headertea {
+    display: flex;
+}
