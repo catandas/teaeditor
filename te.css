@@ -1,8 +1,7 @@
 .nametitle {
     width: 300px;
-    font-family: Noto Sans JP;
-    padding: 30px;
-    font-size: 32px;
+    font-family: "Noto Sans JP Medium";
+    font-size: 27px;
     display: flex;
     font-weight: normal;
     color: saddlebrown;
@@ -10,7 +9,7 @@
 
 .products {
     display: flex;
-    width: 617px;
+    width: 189px;
     justify-content: space-between;
     font-family: "Noto Sans JP Light";
     font-size: 21px;
@@ -21,19 +20,57 @@
     font-family: "Noto Sans JP Light";
     font-size: 21px;
     color: saddlebrown;
-    width: 500px;
+    width: 180px;
 }
 
 .store {
     font-family: "Noto Sans JP Light";
     font-size: 21px;
     color: saddlebrown;
+    width: 900px;
 }
 
 body {
     background-color: beige;
+    width: 100%;
 }
 
 .headertea {
+    display: flex;
+
+}
+.editorTE {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.features {
+    width: 156px;
+    justify-content: space-around;
+    font-family: "Noto Sans JP Light";
+    font-size: 21px;
+    color: saddlebrown;
+
+}
+
+.Testimonials {
+    width: 190px;
+    justify-content: space-around;
+    font-family: "Noto Sans JP Light";
+    font-size: 21px;
+    color: saddlebrown;
+}
+
+.Faq {
+    width: 450px;
+    justify-content: space-around;
+    font-family: "Noto Sans JP Light";
+    font-size: 21px;
+    color: saddlebrown;
+
+}
+
+.headerH {
     display: flex;
 }
