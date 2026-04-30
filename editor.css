@@ -1,0 +1,26 @@
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 150px;
+}
+
+img {
+    width: 670px;
+    height: 390px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 150px;
+    background-color: lemonchiffon;
+    padding: 100px;
+}
+
+.text {
+    font-family: "Ubuntu Mono";
+}
