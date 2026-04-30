@@ -37,7 +37,7 @@ body {
 
 .headertea {
     display: flex;
-    justify-content: flex-end;
+    align-self: flex-end;
     width: 100vw;
 
 }
@@ -76,4 +76,15 @@ body {
 .headerH {
     display: flex;
     width: 100vw;
+}
+
+.image {
+    display: flex;
+    justify-content: center;
+}
+
+.writing-text {
+    font-family: Ubuntu Mono;
+    text-align: center;
+    font-size: 24px;
 }
