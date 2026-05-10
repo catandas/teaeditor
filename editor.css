@@ -4,7 +4,7 @@
     grid-template-rows: repeat(2, 1fr);
     justify-items: center;
     align-items: center;
-    gap: 150px;
+    gap: 90px;
 }
 
 img {
@@ -19,8 +19,12 @@ img {
     gap: 150px;
     background-color: lemonchiffon;
     padding: 100px;
+    font-family: Noto Sans JP;
+    color: tan;
+    font-size: 19px;
 }
 
-.text {
-    font-family: "Ubuntu Mono";
+body {
+    margin: 2vw;
+    background-color: bisque;
 }

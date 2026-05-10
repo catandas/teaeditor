@@ -1,5 +1,5 @@
 .nametitle {
-    width: 300px;
+    width: 100%;
     font-family: "Noto Sans JP Medium";
     font-size: 27px;
     display: flex;
@@ -9,8 +9,7 @@
 
 .products {
     display: flex;
-    width: 189px;
-    justify-content: space-between;
+    width: 50%;
     font-family: "Noto Sans JP Light";
     font-size: 21px;
     color: saddlebrown;
@@ -20,36 +19,35 @@
     font-family: "Noto Sans JP Light";
     font-size: 21px;
     color: saddlebrown;
-    width: 180px;
+    width: 50%;
 }
 
 .store {
     font-family: "Noto Sans JP Light";
     font-size: 21px;
     color: saddlebrown;
-    width: 900px;
+    width: 50%;
 }
 
 body {
     background-color: beige;
-    width: 100%;
 }
 
 .headertea {
     display: flex;
-    align-self: flex-end;
-    width: 100vw;
+    width: 50%;
+    justify-content: space-between;
 
 }
 .editorTE {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-around;
+    width: 50%;
 }
 
 
 .features {
-    width: 156px;
-    justify-content: space-around;
+    width: 50%;
     font-family: "Noto Sans JP Light";
     font-size: 21px;
     color: saddlebrown;
@@ -57,16 +55,14 @@ body {
 }
 
 .Testimonials {
-    width: 190px;
-    justify-content: space-around;
+    width: 50%;
     font-family: "Noto Sans JP Light";
     font-size: 21px;
     color: saddlebrown;
 }
 
 .Faq {
-    width: 450px;
-    justify-content: space-around;
+    width: 50%;
     font-family: "Noto Sans JP Light";
     font-size: 21px;
     color: saddlebrown;
@@ -75,7 +71,7 @@ body {
 
 .headerH {
     display: flex;
-    width: 100vw;
+    justify-content: space-between;
 }
 
 .image {
@@ -84,7 +80,18 @@ body {
 }
 
 .writing-text {
-    font-family: Ubuntu Mono;
+    font-family: "Noto Sans JP";
     text-align: center;
     font-size: 24px;
+}
+
+.menu2 {
+    display: flex;
+    gap: 1275px;
+    /*justify-content: space-between;*/
+    /*width: 100%;*/
+}
+
+.empty {
+    display: block;
 }
