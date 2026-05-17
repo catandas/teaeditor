@@ -1,151 +1,234 @@
-.nametitle {
-    width: 100%;
-    font-family: "Noto Sans JP Medium";
-    font-size: 27px;
-    display: flex;
-    font-weight: normal;
-    color: saddlebrown;
-}
-
-/*.products {*/
-/*    display: flex;*/
-/*    width: 50%;*/
-/*    font-family: "Noto Sans JP Light";*/
-/*    font-size: 21px;*/
-/*    color: saddlebrown;*/
-/*}*/
-
-/*.community {*/
-/*    font-family: "Noto Sans JP Light";*/
-/*    font-size: 21px;*/
-/*    color: saddlebrown;*/
-/*    width: 50%;*/
-}
-
-/*.store {*/
-/*    font-family: "Noto Sans JP Light";*/
-/*    font-size: 21px;*/
-/*    color: saddlebrown;*/
-/*    width: 50%;*/
-/*}*/
-
-body {
-    background-color: beige;
-}
-
-.headertea {
-    display: flex;
-    width: 50%;
-    justify-content: space-between;
-    gap: 50px;
-
-}
-.editorTE {
-    display: flex;
-    justify-content: space-around;
-    width: 50%;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
 
-.features {
-    width: 50%;
-    font-family: "Noto Sans JP Light";
-    font-size: 21px;
-    color: saddlebrown;
-
+body{
+    background:#f4ede4;
+    overflow-x:hidden;
+    font-family:"Noto Sans JP";
+    position:relative;
 }
 
-.Testimonials {
-    width: 50%;
-    font-family: "Noto Sans JP Light";
-    font-size: 21px;
-    color: saddlebrown;
+
+.hero-bg{
+    position:fixed;
+    inset:0;
+
+
+    background:
+            url("city.gif")
+            center/cover no-repeat;
+
+
+    z-index:-3;
+
+
+    animation:zoomBg 18s ease infinite alternate;
 }
 
-.Faq {
-    width: 50%;
-    font-family: "Noto Sans JP Light";
-    font-size: 21px;
-    color: saddlebrown;
 
+.overlay{
+    position:fixed;
+    inset:0;
+
+
+    background:
+            linear-gradient(
+                    rgba(244,237,228,0.60),
+                    rgba(244,237,228,0.82)
+            );
+
+
+    backdrop-filter:blur(3px);
+
+
+    z-index:-2;
 }
 
-.headerH {
-    display: flex;
-    justify-content: space-between;
+
+.headerH{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+
+    padding:25px 50px;
 }
 
-.image {
-    display: flex;
-    justify-content: center;
+
+.nametitle{
+    font-size:34px;
+
+
+    color:#8b5e3c;
+
+
+    font-family:"Times New Roman";
 }
 
-.writing-text {
-    font-family: "Noto Sans JP";
-    text-align: center;
-    font-size: 24px;
+
+.headertea{
+    display:flex;
+    gap:24px;
 }
 
-.menu2 {
-    display: flex;
-    gap: 1275px;
-    /*justify-content: space-between;*/
-    /*width: 100%;*/
-}
 
-.empty {
-    display: block;
-}
-
-/*.products {*/
-/*    background:linear-gradient(*/
-/*            135deg,*/
-/*            #b07d52,*/
-/*            #8b5e3c*/
-/*    );*/
-/*    color:white;*/
-/*    box-shadow:*/
-/*            0 10px 25px rgba(139,94,60,0.25);*/
+.class1{
 
 
-/*    border:none;*/
-/*    border-radius:16px;*/
-
-/*    font-size:16px;*/
-/*    font-weight:600;*/
-/*    cursor:pointer;*/
+    padding:16px 28px;
 
 
-/*    transition:0.3s ease;*/
-/*}*/
+    background:
+            linear-gradient(
+                    135deg,
+                    #b07d52,
+                    #8b5e3c
+            );
 
-.class1 {
-    /*width: 60px;*/
-    padding:16px;
-    text-align:center;
-    background:linear-gradient(
-            135deg,
-            #b07d52,
-            #8b5e3c
-    );
-    color:white;
+
+    color:#f3e5d8;
+
+
+    border-radius:18px;
+
+
     box-shadow:
-            0 10px 25px rgba(139,94,60,0.25);
+            0 12px 30px rgba(139,94,60,.22);
 
 
-    border:none;
-    border-radius:16px;
-
-    font-size:16px;
-    /*font-weight:600;*/
     cursor:pointer;
-    margin: 0 auto;
-    transition:0.3s ease;
-    font-family: Noto Sans JP Light;
-    color: #f3e5d8;
 
+
+    transition:.35s ease;
 }
 
-.class1:hover {
-    box-shadow: 0 10px 35px rgba(255, 204, 128);
+
+.class1:hover{
+
+
+    transform:translateY(-3px);
+
+
+    box-shadow:
+            0 15px 40px rgba(176,125,82,.35);
+}
+
+
+.menu2{
+    display:flex;
+    justify-content:flex-end;
+
+
+    padding-right:60px;
+
+
+    margin-top:12px;
+}
+
+
+.editorTE{
+    display:flex;
+    gap:42px;
+}
+
+
+.features,
+.Testimonials,
+.Faq{
+
+
+    color:#8b5e3c;
+
+
+    font-size:18px;
+
+
+    transition:.3s;
+}
+
+
+.features:hover,
+.Testimonials:hover,
+.Faq:hover{
+
+
+    color:#b07d52;
+}
+
+
+.image{
+    display:flex;
+    justify-content:center;
+
+
+    margin-top:45px;
+}
+
+
+.image img{
+
+
+    width:78%;
+
+
+    border-radius:28px;
+
+
+    box-shadow:
+            0 20px 55px rgba(90,60,35,.20);
+
+
+    transition:.8s ease;
+}
+
+
+.image img:hover{
+
+
+    transform:scale(1.02);
+}
+
+
+
+
+.writing-text{
+
+
+    max-width:1200px;
+
+
+    margin:55px auto;
+
+
+    text-align:center;
+
+
+    font-size:28px;
+
+
+    line-height:1.8;
+
+
+    color:#4a2c1d;
+
+
+    padding:0 40px;
+}
+
+
+@keyframes zoomBg{
+
+
+    from{
+        transform:scale(1);
+    }
+
+
+    to{
+        transform:scale(1.08);
+    }
 }

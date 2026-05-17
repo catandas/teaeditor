@@ -1,30 +1,234 @@
-.cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(2, 1fr);
-    justify-items: center;
-    align-items: center;
-    gap: 90px;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
-img {
-    width: 670px;
-    height: 390px;
+
+body{
+    min-height:100vh;
+
+
+    background:#f3e5d8;
+
+
+    overflow-x:hidden;
+
+
+    font-family:"Noto Sans JP";
+
+
+    position:relative;
+
+
+    padding:60px;
 }
 
-.card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 150px;
-    background-color: lemonchiffon;
-    padding: 100px;
-    font-family: Noto Sans JP;
-    color: tan;
-    font-size: 19px;
+
+
+
+.hero-bg{
+    position:fixed;
+    inset:0;
+
+
+    background:
+            url("city.gif")
+            center/cover no-repeat;
+
+
+    z-index:-3;
+
+
+    animation:zoomBg 18s ease-in-out infinite alternate;
 }
 
-body {
-    margin: 2vw;
-    background-color: beige;
+
+.overlay{
+    position:fixed;
+    inset:0;
+
+
+    background:
+            linear-gradient(
+                    rgba(243,229,216,0.78),
+                    rgba(243,229,216,0.92)
+            );
+
+
+    z-index:-2;
 }
+
+
+
+
+.gallery-title{
+    text-align:center;
+
+
+    font-size:72px;
+
+
+    margin-bottom:70px;
+
+
+    color:#8b5e3c;
+
+
+    font-family:"Noto Sans JP";
+
+
+    letter-spacing:-2px;
+}
+
+
+
+
+.cards{
+    display:grid;
+
+
+    grid-template-columns:
+           repeat(auto-fit, minmax(420px, 1fr));
+
+
+    gap:50px;
+
+
+    max-width:1600px;
+
+
+    margin:auto;
+}
+
+
+
+
+.card{
+    position:relative;
+
+
+    overflow:hidden;
+
+
+    border-radius:32px;
+
+
+    background:
+            rgba(255,255,255,0.18);
+
+
+    backdrop-filter:blur(10px);
+
+
+    border:
+            1px solid rgba(255,255,255,0.3);
+
+
+    box-shadow:
+            0 20px 60px rgba(67,44,24,.15);
+
+
+    transition:0.6s ease;
+
+
+    cursor:pointer;
+}
+
+
+
+
+.card:hover{
+    transform:
+            translateY(-10px)
+            scale(1.02);
+
+
+    box-shadow:
+            0 30px 80px rgba(67,44,24,.25);
+}
+
+
+.card img{
+    width:100%;
+    height:420px;
+
+
+    object-fit:cover;
+
+
+    transition:1s ease;
+}
+
+
+.card:hover img{
+    transform:scale(1.08);
+}
+
+
+
+
+.text{
+    position:absolute;
+
+
+    bottom:35px;
+    left:35px;
+
+
+    color:white;
+
+
+    font-size:34px;
+
+
+    font-family:"Noto Sans JP";
+
+
+    text-shadow:
+            0 5px 20px rgba(0,0,0,0.5);
+
+
+    z-index:3;
+}
+
+
+
+
+
+
+.card::after{
+    content:"";
+
+
+    position:absolute;
+
+
+    inset:0;
+
+
+    background:
+            linear-gradient(
+                    to top,
+                    rgba(0,0,0,0.55),
+                    transparent 45%
+            );
+}
+
+
+
+
+@keyframes zoomBg{
+    from{
+        transform:scale(1);
+    }
+
+
+    to{
+        transform:scale(1.05);
+    }
+}
+
+
+
+
